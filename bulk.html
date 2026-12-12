@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bulk & custom orders · SG Packaging</title>
+  <meta name="description" content="Wholesale rates, custom branding and festive bulk orders for clear sweet boxes, cookie boxes and jars.">
+  <meta name="theme-color" content="#161614">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="bulk">
+<main class="wrap">
+  <div class="bulk-hero">
+    <div>
+      <div class="eyebrow mono">Wholesale · Distributors · Brands</div>
+      <h1 class="h-xl">Bulk orders, straight from the factory.</h1>
+      <p class="lede" style="margin-top:22px">Buying for a chain of sweet shops, a festive gifting season or your own brand? Tell us what you need. We'll reply with stock, the price and the dispatch date, usually within a few hours.</p>
+
+      <div class="offers">
+        <div class="offer"><span class="mono">01</span><h3>Wholesale rates</h3><p>Better rates from 10 cartons. Distributor pricing is available for regular monthly orders.</p></div>
+        <div class="offer"><span class="mono">02</span><h3>Your brand on it</h3><p>Printed labels, logo stickers, ribbons and printed lids, so your box looks like your brand.</p></div>
+        <div class="offer"><span class="mono">03</span><h3>Festive season stock</h3><p>Book Diwali, Raksha Bandhan and wedding-season stock early, and we'll hold it for you.</p></div>
+        <div class="offer"><span class="mono">04</span><h3>New sizes & moulds</h3><p>Need a size we don't make? For large volumes we can develop a new mould with you.</p></div>
+      </div>
+    </div>
+
+    <form class="bulk-form" id="bulk-form" novalidate>
+      <h2>Get a bulk quote</h2>
+      <p>Fill this in and it opens WhatsApp with your enquiry ready to send.</p>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Business name<input name="biz" autocomplete="organization"></label>
+      <label>Mobile number<input name="phone" required inputmode="numeric" maxlength="10" placeholder="10-digit mobile" autocomplete="tel-national"></label>
+      <label>City<input name="city" autocomplete="address-level2"></label>
+      <label>Product<select name="product" id="bulk-product"></select></label>
+      <label>Quantity (pieces)<input name="qty" inputmode="numeric" placeholder="e.g. 5000"></label>
+      <div class="needs" role="group" aria-label="I also need">
+        <label><input type="checkbox" name="need" value="Logo printing"><span>Logo printing</span></label>
+        <label><input type="checkbox" name="need" value="Gold tray inserts"><span>Gold tray inserts</span></label>
+        <label><input type="checkbox" name="need" value="Ribbons"><span>Ribbons</span></label>
+        <label><input type="checkbox" name="need" value="Custom size"><span>Custom size</span></label>
+      </div>
+      <label>Anything else?<textarea name="msg" placeholder="Delivery date, city, sample request…"></textarea></label>
+      <p class="err" id="bulk-err" hidden>Please add your name and a valid 10-digit mobile number.</p>
+      <button class="btn btn-wa btn-block lg" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg> Send enquiry on WhatsApp</button>
+    </form>
+  </div>
+</main>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop all boxes & jars · SG Packaging</title>
+  <meta name="description" content="Crystal-clear acrylic boxes and jars for sweets, cookies, namkeen and dry fruits, at factory rates.">
+  <meta name="theme-color" content="#161614">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="shop">
+<main class="wrap">
+  <header class="page-hd">
+    <div class="eyebrow mono">Catalogue</div>
+    <h1 class="h-lg" id="shop-title">All boxes & jars</h1>
+    <p class="lede" id="shop-sub"></p>
+  </header>
+
+  <div class="shop">
+    <aside class="shop-side" aria-label="Filters">
+      <div class="shop-side-hd"><span class="mono">Filters</span><button class="icon-btn" data-side-close aria-label="Close filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <div id="filters"></div>
+      <button class="btn btn-ink btn-block filter-btn" data-side-close>Show results</button>
+    </aside>
+
+    <div>
+      <div class="toolbar">
+        <div style="display:flex;gap:10px;align-items:center">
+          <button class="chip filter-btn" id="filter-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <span id="filter-count"></span></button>
+          <span class="mono muted" id="count"></span>
+        </div>
+        <select id="sort" aria-label="Sort products">
+          <option value="pop">Sort: Popular</option>
+          <option value="low">Price: Low to high</option>
+          <option value="high">Price: High to low</option>
+          <option value="name">Name: A–Z</option>
+        </select>
+      </div>
+      <div class="active" id="active"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+</main>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
